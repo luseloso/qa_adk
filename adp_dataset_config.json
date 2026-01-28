@@ -1,0 +1,9 @@
+{
+  "datasets": [
+    {
+      "type": "bigquery",
+      "name": "document_processing_alex.chunk_summaries_wfn_associate",
+      "description": "This is a table consist of chunk summaries for WFN associates documents. The table consist of following fields: chunk_index (indicate index of the chunk from a document), chunk_text (text chunk from document), summary (summary of the chunk content), metadata (document relevent metadata), source (document identifier). The data is used to help WFN associates to quickly understand the content of large documents by providing concise summaries of text chunks."
+    }
+  ]
+}
